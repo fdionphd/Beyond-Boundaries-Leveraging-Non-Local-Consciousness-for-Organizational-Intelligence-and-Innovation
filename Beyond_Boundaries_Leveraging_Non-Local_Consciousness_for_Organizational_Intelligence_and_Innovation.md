@@ -2,7 +2,7 @@
 **White Paper Series: Advanced Cognitive Frameworks for Industry**  
 **Date:** October 2023  
 **Focus:** Cognitive Science, Leadership Strategy, R&D Innovation, Therapeutic Application  
-**Author:** F. Dion, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))
+**Author:** Dion Fryson, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))
 
 ---
 ## Executive Summary
@@ -116,11 +116,11 @@ As artificial intelligence increasingly dominates algorithmic processing, human 
 ## References & Further Reading
 
 *   **Bohm, D. (1980).** *Wholeness and the Implicate Order.*
-*   **F. Dion, Ph.D. (2023).** [Non-Local Consciousness and Attention](https://doi.org/10.5281/zenodo.18398747).
-*   **F. Dion, Ph.D. (2023).** [Psychodynamic Collapse and State Shifts: The Structural Dynamics of Conscious Actuality](https://doi.org/10.5281/zenodo.18398558).
-*   **F. Dion, Ph.D. (2023).** [The Epistemological Interplay of Receptive Awareness and Active Understanding](https://doi.org/10.5281/zenodo.18398673).
+*   **Dion Fryson, Ph.D. (2023).** [Non-Local Consciousness and Attention](https://doi.org/10.5281/zenodo.18398747).
+*   **Dion Fryson, Ph.D. (2023).** [Psychodynamic Collapse and State Shifts: The Structural Dynamics of Conscious Actuality](https://doi.org/10.5281/zenodo.18398558).
+*   **Dion Fryson, Ph.D. (2023).** [The Epistemological Interplay of Receptive Awareness and Active Understanding](https://doi.org/10.5281/zenodo.18398673).
 *   **Radin, D. (2018).** *Real Magic: Ancient Wisdom, Modern Science.*
 
 ---
 **Formal TUOS Press Citation:**
-F. Dion, Ph.D. (2023). *Beyond Boundaries: Leveraging Non-Local Consciousness for Organizational Intelligence and Innovation*. TUOS Press. https://doi.org/10.5281/zenodo.18398749
+Dion Fryson, Ph.D. (2023). *Beyond Boundaries: Leveraging Non-Local Consciousness for Organizational Intelligence and Innovation*. TUOS Press. https://doi.org/10.5281/zenodo.18398749
